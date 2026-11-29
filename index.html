@@ -3,12 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plush&Ko Analytics — Платформа управления инцидентами и рисками</title>
+    <meta name="yandex-verification" content="0d9b8ec1f7c89de3" />
+    
+    <!-- SEO БЛОК -->
+    <title>Plush&Ko Analytics — системы мониторинга и предиктивной аналитики</title>
+    <meta name="description" content="Автономные системы управления инцидентами и рисками для флота, энергетики и малого бизнеса. Работают без интернета. Включены в Реестр российского ПО (№ 35772, № 35773).">
+    <meta name="keywords" content="мониторинг инцидентов, предиктивная аналитика, реестр российского ПО, on-premise, учет на флоте, автоматизация энергообъектов, Marine Safety Monitor, Energy Analytics">
+    <meta property="og:title" content="Plush&Ko Analytics — системы мониторинга для флота и энергетики">
+    <meta property="og:description" content="Автономные системы управления инцидентами и рисками. Работают без интернета. Включены в Реестр российского ПО.">
+    <meta property="og:type" content="website">
+    
+    <!-- Фавикон -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23070f1a'/><text x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='bold' text-anchor='middle' fill='%232dd4bf'>P</text></svg>">
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
     <style>
+        /* ... (Твой CSS остается без изменений, я его не трогаю) ... */
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Inter', sans-serif; background-color: #070f1a; color: #e2e8f0; line-height: 1.6; -webkit-font-smoothing: antialiased; }
         .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
@@ -202,6 +215,9 @@
             <div class="hero-overlay"></div>
             <div class="container">
                 <span class="badge">Платформа управления инцидентами и рисками</span>
+                <!-- Скрытый H1 для поисковиков, чтобы они понимали суть сайта -->
+                <h1 style="display:none;">Автономные системы мониторинга и предиктивной аналитики для флота и энергетики</h1>
+                
                 <h1>Данные есть.<br><span class="text-accent">Картины нет.</span></h1>
                 <p class="subtitle">
                     Автономные системы сбора, визуализации и прогнозирования инцидентов 
@@ -874,6 +890,24 @@
 
     function showPage(pageId, updateHash) {
         if (typeof updateHash === 'undefined') updateHash = true;
+
+        // --- SEO: Динамическая смена Title и Description ---
+        const titles = {
+            'home': 'Plush&Ko Analytics — системы мониторинга и предиктивной аналитики',
+            'fleet': 'Marine Safety Monitor — учет инцидентов на флоте (Реестр ПО)',
+            'energy': 'Energy Analytics Platform — мониторинг энергообъектов (Реестр ПО)',
+            'salon': 'Салон Lite — программа учета для салона красоты',
+            'clinic': 'Клиника Lite — программа учета для стоматологии',
+            'shop': 'Магазин Lite — программа учета для магазина',
+            'yavka': 'Явка — учет для школ и кружков',
+            'autoschool': 'Автошкола Lite — учет курсантов и часов вождения',
+            'docs': 'Документация на ПО Plush&Ko Analytics',
+            'prices': 'Цены и тарифы на ПО Plush&Ko Analytics'
+        };
+        if (titles[pageId]) {
+            document.title = titles[pageId];
+        }
+        // --------------------------------------------------
 
         homePage.style.display = 'none';
         Object.values(pages).forEach(p => {

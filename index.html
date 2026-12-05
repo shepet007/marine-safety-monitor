@@ -3,16 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO: Верификация -->
     <meta name="yandex-verification" content="0d9b8ec1f7c89de3" />
     <meta name="google-site-verification" content="884YY4zWICyt6xHXscceWaGT346LV8HgV_EFkiq6xxg" />
     
-    <!-- SEO БЛОК -->
-    <title>Plush&Ko Analytics — системы мониторинга и предиктивной аналитики</title>
-    <meta name="description" content="Автономные системы управления инцидентами и рисками для флота, энергетики и малого бизнеса. Работают без интернета. Включены в Реестр российского ПО (№ 35772, № 35773).">
-    <meta name="keywords" content="мониторинг инцидентов, предиктивная аналитика, реестр российского ПО, on-premise, учет на флоте, автоматизация энергообъектов, Marine Safety Monitor, Energy Analytics">
-    <meta property="og:title" content="Plush&Ko Analytics — системы мониторинга для флота и энергетики">
-    <meta property="og:description" content="Автономные системы управления инцидентами и рисками. Работают без интернета. Включены в Реестр российского ПО.">
+    <!-- SEO: Основные мета-теги -->
+    <title>Plush&Ko Analytics — on-premise системы учёта инцидентов и рисков | Реестр российского ПО</title>
+    <meta name="description" content="Автономные системы учёта инцидентов и управления рисками для флота и энергетики. Работают без интернета. Включены в Реестр российского ПО (№ 35772, № 35773).">
+    <meta name="keywords" content="учёт инцидентов, управление рисками, реестр российского ПО, on-premise, Marine Safety Monitor, Energy Analytics Platform, мониторинг флота, аналитика энергообъектов">
+    
+    <link rel="canonical" href="https://www.plushandko.ru/" />
+    
+    <!-- SEO: Open Graph для соцсетей -->
+    <meta property="og:title" content="Plush&Ko Analytics — системы учёта инцидентов и рисков">
+    <meta property="og:description" content="Автономные on-premise системы для флота и энергетики. Работают без интернета. Включены в Реестр российского ПО.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.plushandko.ru/">
+    <meta property="og:image" content="https://www.plushandko.ru/og-image.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta name="twitter:card" content="summary_large_image">
     
     <!-- Фавикон -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23070f1a'/><text x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='bold' text-anchor='middle' fill='%232dd4bf'>P</text></svg>">
@@ -22,7 +32,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <style>
-        /* ... (Твой CSS остается без изменений, я его не трогаю) ... */
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Inter', sans-serif; background-color: #070f1a; color: #e2e8f0; line-height: 1.6; -webkit-font-smoothing: antialiased; }
         .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
@@ -211,14 +220,12 @@
                 <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1920&q=80')"></div>
                 <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1920&q=80')"></div>
                 <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1920&q=80')"></div>
-                <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1920&q=80')"></div>
+                <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=80')"></div>
             </div>
             <div class="hero-overlay"></div>
             <div class="container">
                 <span class="badge">Платформа управления инцидентами и рисками</span>
-                <!-- Скрытый H1 для поисковиков, чтобы они понимали суть сайта -->
                 <h1 style="display:none;">Автономные системы мониторинга и предиктивной аналитики для флота и энергетики</h1>
-                
                 <h1>Данные есть.<br><span class="text-accent">Картины нет.</span></h1>
                 <p class="subtitle">
                     Автономные системы сбора, визуализации и прогнозирования инцидентов 
@@ -884,31 +891,36 @@
         docs: document.getElementById('page-docs'),
         prices: document.getElementById('page-prices')
     };
-    const dropdownToggle = document.getElementById('dropdownToggle');
-    const dropdownMenu = document.getElementById('dropdownMenu');
-    const mobileToggle = document.getElementById('mobileToggle');
-    const navLinks = document.getElementById('navLinks');
+
+    const titles = {
+        'home': 'Plush&Ko Analytics — on-premise системы учёта инцидентов и рисков | Реестр российского ПО',
+        'fleet': 'Marine Safety Monitor — учёт инцидентов на флоте без интернета | Реестр ПО №35772',
+        'energy': 'Energy Analytics Platform — мониторинг энергообъектов | Реестр ПО №35773',
+        'salon': 'Салон Lite — программа учёта для салона красоты без подписки',
+        'clinic': 'Клиника Lite — программа учёта для стоматологии и клиники',
+        'shop': 'Магазин Lite — программа учёта для магазина',
+        'yavka': 'Явка — учёт посещений и абонементов для клубов и кружков',
+        'autoschool': 'Автошкола Lite — учёт курсантов и часов вождения',
+        'docs': 'Документация на программное обеспечение Plush&Ko Analytics',
+        'prices': 'Цены на программное обеспечение Plush&Ko Analytics'
+    };
+
+    const descriptions = {
+        'home': 'Автономные системы учёта инцидентов и управления рисками для флота и энергетики. Работают без интернета. Включены в Реестр российского ПО.',
+        'fleet': 'Marine Safety Monitor — on-premise система учёта инцидентов и рисков на флоте. Работает без интернета. Реестр российского ПО №35772.',
+        'energy': 'Energy Analytics Platform — система мониторинга и учёта инцидентов на энергообъектах. On-premise. Реестр российского ПО №35773.'
+    };
+
+    function updateMeta(pageId) {
+        if (titles[pageId]) document.title = titles[pageId];
+        const metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc && descriptions[pageId]) {
+            metaDesc.setAttribute('content', descriptions[pageId]);
+        }
+    }
 
     function showPage(pageId, updateHash) {
         if (typeof updateHash === 'undefined') updateHash = true;
-
-        // --- SEO: Динамическая смена Title и Description ---
-        const titles = {
-            'home': 'Plush&Ko Analytics — системы мониторинга и предиктивной аналитики',
-            'fleet': 'Marine Safety Monitor — учет инцидентов на флоте (Реестр ПО)',
-            'energy': 'Energy Analytics Platform — мониторинг энергообъектов (Реестр ПО)',
-            'salon': 'Салон Lite — программа учета для салона красоты',
-            'clinic': 'Клиника Lite — программа учета для стоматологии',
-            'shop': 'Магазин Lite — программа учета для магазина',
-            'yavka': 'Явка — учет для школ и кружков',
-            'autoschool': 'Автошкола Lite — учет курсантов и часов вождения',
-            'docs': 'Документация на ПО Plush&Ko Analytics',
-            'prices': 'Цены и тарифы на ПО Plush&Ko Analytics'
-        };
-        if (titles[pageId]) {
-            document.title = titles[pageId];
-        }
-        // --------------------------------------------------
 
         homePage.style.display = 'none';
         Object.values(pages).forEach(p => {
@@ -926,6 +938,13 @@
             setTimeout(() => pages[pageId].classList.add('active'), 10);
             if (updateHash) window.location.hash = pageId;
         }
+
+        updateMeta(pageId);
+
+        const navLinks = document.getElementById('navLinks');
+        const mobileToggle = document.getElementById('mobileToggle');
+        const dropdownMenu = document.getElementById('dropdownMenu');
+        const dropdownToggle = document.getElementById('dropdownToggle');
 
         if (navLinks) navLinks.classList.remove('mobile-open');
         if (mobileToggle) mobileToggle.textContent = '☰';
@@ -972,6 +991,8 @@
         });
     }
 
+    var dropdownToggle = document.getElementById('dropdownToggle');
+    var dropdownMenu = document.getElementById('dropdownMenu');
     if (dropdownToggle) {
         dropdownToggle.addEventListener('click', function(e) {
             e.stopPropagation();
@@ -987,6 +1008,8 @@
         }
     });
 
+    var mobileToggle = document.getElementById('mobileToggle');
+    var navLinks = document.getElementById('navLinks');
     if (mobileToggle) {
         mobileToggle.addEventListener('click', function() {
             navLinks.classList.toggle('mobile-open');
@@ -1011,6 +1034,7 @@
             window.location.href = 'mailto:shepet007@mail.ru?subject=' + subject + '&body=' + body;
         });
     }
+
     showPage(pageFromHash(), false);
 })();
 </script>
